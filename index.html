@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12233f">
+  <title>地デジ チャンネル・周波数変換</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">TERRESTRIAL DIGITAL TV</p>
+      <h1>地デジ チャンネル・周波数変換</h1>
+      <p class="lead">物理チャンネルと中心周波数を、すばやく双方向に変換します。</p>
+    </div>
+  </header>
+  <main class="main">
+    <section class="card">
+      <div class="card-head"><span class="icon">CH</span><div><h2>物理チャンネルから変換</h2><p class="caption">UHF 13～52ch</p></div></div>
+      <label for="channel">物理チャンネル</label>
+      <div class="field"><select id="channel"><option value="">選択してください</option></select><span class="unit">ch</span></div>
+      <div class="result" aria-live="polite"><div class="result-label">中心周波数</div><div class="value" id="frequencyResult">—</div></div>
+    </section>
+    <section class="card">
+      <div class="card-head"><span class="icon">MHz</span><div><h2>中心周波数から変換</h2><p class="caption">473.142857～707.142857 MHz</p></div></div>
+      <label for="frequency">中心周波数</label>
+      <div class="field"><input id="frequency" type="number" inputmode="decimal" min="473.142857" max="707.142857" step="any" placeholder="例：473.142857"><span class="unit">MHz</span></div>
+      <div class="result" aria-live="polite"><div class="result-label">物理チャンネル</div><div class="value" id="channelResult">—</div><p class="message" id="frequencyMessage">周波数を入力してください</p></div>
+    </section>
+    <p class="note">日本の地上デジタルテレビ放送（UHF）に対応。周波数は公称中心周波数です。</p>
+  </main>
+</body>
+</html>
